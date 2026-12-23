@@ -1,0 +1,14 @@
+{
+  "name": "hsk3-xiaoxiao-audio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate-mp3.mjs",
+    "server": "node server/server.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
